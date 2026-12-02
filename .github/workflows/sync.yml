@@ -1,4 +1,4 @@
-name: Sync upstream branches
+name: Sync art
 
 on:
   schedule:
@@ -26,9 +26,9 @@ jobs:
 
       - name: Sync branches from upstream
         env:
-          UPSTREAM_URL: "https://github.com/Evolution-X/art"
-          TARGET_BRANCHES: "bka cnb udc vic"
-          UPSTREAM_BRANCHES: "bka cnb udc vic"
+          UPSTREAM_URL: "https://github.com/Evolution-X/art.git"
+          TARGET_BRANCHES: "cnb"
+          UPSTREAM_BRANCHES: "cnb"
         run: |
           set -euo pipefail
           read -r -a targets <<< "$TARGET_BRANCHES"
